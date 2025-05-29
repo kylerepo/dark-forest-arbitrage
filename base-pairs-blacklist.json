@@ -1,0 +1,1700 @@
+[{
+  "_id": {
+    "$oid": "681f30549f86a43c2e610df9"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Mochi",
+      "symbol": "MOCHI",
+      "address": "0xF6e932Ca12afa26665dC4dDE7e27be02A7c02e50"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0xbe09692245268B607c3029469d14bE06191A0566"
+},
+{
+  "_id": {
+    "$oid": "681f30559f86a43c2e610dfb"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Tribbles",
+      "symbol": "TRBL",
+      "address": "0x0e6a63258E6Dda02c57e18D3d6534969D4172936"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0xcE5518Af374263d67AF34198EA8423F271f16714"
+},
+{
+  "_id": {
+    "$oid": "681f30559f86a43c2e610dfd"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "The DUB Token",
+      "symbol": "DUB",
+      "address": "0x30457a1ab7cd796d6E55E4e5BA12e09f2283e856"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0xC39910D0d751a7dbcE95A7662d0e56260Bbe38AD"
+},
+{
+  "_id": {
+    "$oid": "681f30569f86a43c2e610dff"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "AlienBase Token",
+      "symbol": "ALB",
+      "address": "0x1dd2d631c92b1aCdFCDd51A0F7145A50130050C4"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0x30b07Db4174F9f7Fbc581762ca60C6BC25870BE5"
+},
+{
+  "_id": {
+    "$oid": "681f30569f86a43c2e610e01"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Wrapped Ether",
+      "symbol": "WETH",
+      "address": "0x4200000000000000000000000000000000000006"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0xd79Ef386f26E40B5e60e4aeB324F2678F6eBbF49"
+},
+{
+  "_id": {
+    "$oid": "681f305e9f86a43c2e610e0b"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "USD Base Coin",
+      "symbol": "USDbC",
+      "address": "0xd9aAEc86B65D86f6A7B5B1b0c42FFA531710b6CA"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0xe9B0A6bc01B9b4eE44C7B012EC7d5A5EEAcc40df"
+},
+{
+  "_id": {
+    "$oid": "681f305e9f86a43c2e610e0d"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Wrapped Ether",
+      "symbol": "WETH",
+      "address": "0x4200000000000000000000000000000000000006"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0xeF24722d5daE32Dc155d961561cFFbc5f347EeE7"
+},
+{
+  "_id": {
+    "$oid": "681f5045b27d2b0d29f7e93f"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Cookie",
+      "symbol": "Cookie",
+      "address": "0x614747C53CB1636b4b962E15e1D66D3214621100"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0x2EB5b9C15cc097dFbBe91E72787821f3e2525c1D"
+},
+{
+  "_id": {
+    "$oid": "681f5046b27d2b0d29f7e941"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Wrapped Ether",
+      "symbol": "WETH",
+      "address": "0x4200000000000000000000000000000000000006"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0x9072FEd6661a64766A17ac4415DbeF0aFff627df"
+},
+{
+  "_id": {
+    "$oid": "681f50eab27d2b0d29f7e943"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Virtual Protocol",
+      "symbol": "VIRTUAL",
+      "address": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b"
+    },
+    "simulationresult": {
+      "buytax": 0.9999999972674013,
+      "selltax": 1.0000000000000044,
+      "transfertax": 0,
+      "buygas": "156709",
+      "sellgas": "109690"
+    }
+  },
+  "pair": "0xdEd72b40970af70720aDBc5127092f3152392273"
+},
+{
+  "_id": {
+    "$oid": "681f50fab27d2b0d29f7e945"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Dai Stablecoin",
+      "symbol": "DAI",
+      "address": "0x50c5725949A6F0c72E6C4a641F24049A917DB0Cb"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0x705758a881827A9466b8293723EB6AE92EfE8FA1"
+},
+{
+  "_id": {
+    "$oid": "681f50fbb27d2b0d29f7e947"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Coinbase Wrapped Staked ETH",
+      "symbol": "cbETH",
+      "address": "0x2Ae3F1Ec7F1F5012CFEab0185bfc7aa3cf0DEc22"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0x32a0fC4EcC53C8d3e865127567A6D843Dd2A0065"
+},
+{
+  "_id": {
+    "$oid": "681f50fcb27d2b0d29f7e949"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "USD Coin",
+      "symbol": "USDC",
+      "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0x288976Ed5C798937cc58954deeE471dfbcd3F23B"
+},
+{
+  "_id": {
+    "$oid": "681f518db27d2b0d29f7e94b"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Wrapped Ether",
+      "symbol": "WETH",
+      "address": "0x4200000000000000000000000000000000000006"
+    },
+    "simulationresult": {
+      "buytax": 3.0000001700762344,
+      "selltax": 0,
+      "transfertax": 0,
+      "buygas": "271334",
+      "sellgas": "103940"
+    }
+  },
+  "pair": "0x0162cCBE8961b9e33c788c463F4c9428333b2D6f"
+},
+{
+  "_id": {
+    "$oid": "681f51c8b27d2b0d29f7e94d"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Virtual Protocol",
+      "symbol": "VIRTUAL",
+      "address": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b"
+    },
+    "simulationresult": {
+      "buytax": 0.9999999990116245,
+      "selltax": 1.0000000000000016,
+      "transfertax": 0,
+      "buygas": "156629",
+      "sellgas": "109770"
+    }
+  },
+  "pair": "0xc8d41177c5a81390E955D06BE99520079B91ac9A"
+},
+{
+  "_id": {
+    "$oid": "681f51c8b27d2b0d29f7e94f"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Polytrader by Virtuals",
+      "symbol": "POLY",
+      "address": "0x2676E4e0E2eB58D9Bdb5078358ff8A3a964CEdf5"
+    },
+    "simulationresult": {
+      "buytax": 1.0000000000000002,
+      "selltax": 0.9999988993137365,
+      "transfertax": 0,
+      "buygas": "169507",
+      "sellgas": "109392"
+    }
+  },
+  "pair": "0xDe40586745a4e21efC0e8E0073cDd431aE88876a"
+},
+{
+  "_id": {
+    "$oid": "681f51dab27d2b0d29f7e953"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "sekoia by Virtuals",
+      "symbol": "SEKOIA",
+      "address": "0x1185cB5122Edad199BdBC0cbd7a0457E448f23c7"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0x55A4C51297c6653658734c7c141Ac5AF16E00513"
+},
+{
+  "_id": {
+    "$oid": "681f51dbb27d2b0d29f7e955"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Virtual Protocol",
+      "symbol": "VIRTUAL",
+      "address": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b"
+    },
+    "simulationresult": {
+      "buytax": 0.9999999972541057,
+      "selltax": 1.0000000000000064,
+      "transfertax": 0,
+      "buygas": "156709",
+      "sellgas": "109690"
+    }
+  },
+  "pair": "0x9e046C706F9EA6cE8f9287d30a15438c07F42D64"
+},
+{
+  "_id": {
+    "$oid": "681f51dbb27d2b0d29f7e957"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Neurobro by Virtuals",
+      "symbol": "BRO",
+      "address": "0xc796E499CC8f599A2a8280825d8BdA92F7a895e0"
+    },
+    "simulationresult": {
+      "buytax": 1.0000000000000044,
+      "selltax": 0.9999995194177035,
+      "transfertax": 0,
+      "buygas": "169507",
+      "sellgas": "109392"
+    }
+  },
+  "pair": "0x932a65f4E1F12c969F0e0636097e094d69a89aC3"
+},
+{
+  "_id": {
+    "$oid": "681f71efc36b505afc8a48eb"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "nomAI by Virtuals",
+      "symbol": "NOMAI",
+      "address": "0x4d70f1058b73198F12a76C193AEf5Db5dD75BabD"
+    },
+    "simulationresult": {
+      "buytax": 1.0000000000000024,
+      "selltax": 0.9999989022265777,
+      "transfertax": 0,
+      "buygas": "169507",
+      "sellgas": "109392"
+    }
+  },
+  "pair": "0x53a4dD1eb0e48DC079bF44B4853b18ec5d89A315"
+},
+{
+  "_id": {
+    "$oid": "681f7284c36b505afc8a48ed"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Degen",
+      "symbol": "DEGEN",
+      "address": "0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0x152375ed731bD67717Fe3A12f62a9A2a27f46400"
+},
+{
+  "_id": {
+    "$oid": "681f7285c36b505afc8a48ef"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Mochi",
+      "symbol": "MOCHI",
+      "address": "0xF6e932Ca12afa26665dC4dDE7e27be02A7c02e50"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0xB5e2797682aC84f1432CF7cA458A8b35a848a08F"
+},
+{
+  "_id": {
+    "$oid": "681f73a6c36b505afc8a48f1"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Toshi",
+      "symbol": "TOSHI",
+      "address": "0xAC1Bd2486aAf3B5C0fc3Fd868558b082a531B2B4"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0x30D69e95bAA2D9f1e01749D802741c5710B5F62A"
+},
+{
+  "_id": {
+    "$oid": "681f73a6c36b505afc8a48f3"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "BasisOS by Virtuals",
+      "symbol": "BIOS",
+      "address": "0x73Cb479f2ccf77BAd90BcDA91e3987358437240A"
+    },
+    "simulationresult": {
+      "buytax": 0.9999999999999928,
+      "selltax": 0.9999995564393722,
+      "transfertax": 0,
+      "buygas": "169331",
+      "sellgas": "108562"
+    }
+  },
+  "pair": "0xC98223367DdCd80ca3f7368362Fa3ceC20B3264d"
+},
+{
+  "_id": {
+    "$oid": "681f73f4c36b505afc8a48f7"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Maelstrom",
+      "symbol": "MAEL",
+      "address": "0x646a6C171149E0E72546C60D7AaC4E73f6152b2c"
+    },
+    "simulationresult": {
+      "buytax": 0.9999997529580791,
+      "selltax": 0.9979738758088698,
+      "transfertax": 0.99,
+      "buygas": "172300",
+      "sellgas": "111891"
+    }
+  },
+  "pair": "0x27e18f9d7Ae43e683f4e13775ee4977588Ab8DE3"
+},
+{
+  "_id": {
+    "$oid": "681f73f5c36b505afc8a48f9"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "ChompCoin",
+      "symbol": "CHOMP",
+      "address": "0xebfF2db643Cf955247339c8c6bCD8406308ca437"
+    },
+    "simulationresult": {
+      "buytax": -9605.861302782436,
+      "selltax": 0.9792950238881573,
+      "transfertax": 0,
+      "buygas": "153087",
+      "sellgas": "113645"
+    }
+  },
+  "pair": "0x0a7eD83a6939859AFd0892f6d5d5f8C6a165e259"
+},
+{
+  "_id": {
+    "$oid": "681f7f0ff6230fd701d1b2ae"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Wrapped Ether",
+      "symbol": "WETH",
+      "address": "0x4200000000000000000000000000000000000006"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0xCefB04d884C9414140286B01754126b61DF6b247"
+},
+{
+  "_id": {
+    "$oid": "681f839cedb2e9152b99dbae"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "MRD Token",
+      "symbol": "MRD",
+      "address": "0xD3b8c483623f67f3Ef42e159783464bB81DB12db"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "153087",
+      "sellgas": "113645"
+    }
+  },
+  "pair": "0x80e9a9df50Fe1e82b5D315afF31aA4FA10B1aD35"
+},
+{
+  "_id": {
+    "$oid": "681f83dcedb2e9152b99dbaf"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "MRD Token 2",
+      "symbol": "MRD 2",
+      "address": "0xD3b8c483623f67f3Ef42e159783464bB81DB12db"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "153087",
+      "sellgas": "113645"
+    }
+  },
+  "pair": "0x17710560343b7735D754Fa9FD687357002b881bA"
+},
+{
+  "_id": {
+    "$oid": "681f84f15afcd5ce2abba8f5"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Wrapped Ether",
+      "symbol": "WETH",
+      "address": "0x4200000000000000000000000000000000000006"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0xf57ed21D0fC31b6bC0ef88Fd383f38CcaE35aD1d"
+},
+{
+  "_id": {
+    "$oid": "681f86de3719b7c766bd5cd8"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Tribbles",
+      "symbol": "TRBL",
+      "address": "0x0e6a63258E6Dda02c57e18D3d6534969D4172936"
+    },
+    "simulationresult": {
+      "buytax": 0.9999999999999959,
+      "selltax": 0.9535111935140179,
+      "transfertax": 0,
+      "buygas": "163971",
+      "sellgas": "106706"
+    }
+  },
+  "pair": "0x50De933D8F6Fb307Fa0B2096DdAf87002B7c0f09"
+},
+{
+  "_id": {
+    "$oid": "681f86df3719b7c766bd5cda"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Mochi",
+      "symbol": "MOCHI",
+      "address": "0xF6e932Ca12afa26665dC4dDE7e27be02A7c02e50"
+    },
+    "simulationresult": {
+      "buytax": 0.9999995793519014,
+      "selltax": 0.9999999999999988,
+      "transfertax": 0,
+      "buygas": "307531",
+      "sellgas": "109353"
+    }
+  },
+  "pair": "0x5C9CbC67512D266Cf93E3aDaAf1c6076b3060Fbf"
+},
+{
+  "_id": {
+    "$oid": "681f86e03719b7c766bd5cdc"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Wrapped Ether",
+      "symbol": "WETH",
+      "address": "0x4200000000000000000000000000000000000006"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0xeD9682343e70Ba0f399897FC059d920239626319"
+},
+{
+  "_id": {
+    "$oid": "681f87e03719b7c766bd5cde"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "BASEPUP",
+      "symbol": "BASEPUP",
+      "address": "0x2B177e990c5594C713C422D1573c892F3c186b8A"
+    },
+    "simulationresult": {
+      "buytax": 0.9985608164100234,
+      "selltax": 0.9243582402613373,
+      "transfertax": 0.99,
+      "buygas": "171361",
+      "sellgas": "110807"
+    }
+  },
+  "pair": "0xd96770347D36a821Fe3424E034eD1268314b4F59"
+},
+{
+  "_id": {
+    "$oid": "681f87e13719b7c766bd5ce0"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Beni",
+      "symbol": "BENI",
+      "address": "0xDe7a416ac821C77478340EEBaA21b68297025eF3"
+    },
+    "simulationresult": {
+      "buytax": -59.18690097407682,
+      "selltax": 0.9845984081177644,
+      "transfertax": 0,
+      "buygas": "171596",
+      "sellgas": "118430"
+    }
+  },
+  "pair": "0x0B4B1294C96E9B07BEd5b563755e02D861bE847C"
+},
+{
+  "_id": {
+    "$oid": "681f87ec3719b7c766bd5ce2"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Based Sharon",
+      "symbol": "Share",
+      "address": "0x0B4D676eEBf9bf99a70dA085E1D2381190F7D3bb"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0x8cee9290754Eee04030FA01FFA2AFb908E19Ec19"
+},
+{
+  "_id": {
+    "$oid": "681f87ec3719b7c766bd5ce4"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Wrapped Ether",
+      "symbol": "WETH",
+      "address": "0x4200000000000000000000000000000000000006"
+    },
+    "simulationresult": {
+      "buytax": 3.0716567604552933,
+      "selltax": 1.9936043889011168,
+      "transfertax": 0,
+      "buygas": "280041",
+      "sellgas": "116453"
+    }
+  },
+  "pair": "0x3881d9352f5a99Aa058ECDe2724450C4F79a48D3"
+},
+{
+  "_id": {
+    "$oid": "681f880a3719b7c766bd5ce6"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Uranus",
+      "symbol": "URANUS",
+      "address": "0x5C4348E963369e124cB8E9b1a619F2f6f1717b58"
+    },
+    "simulationresult": {
+      "buytax": 11.997697387855359,
+      "selltax": 11.498073421687767,
+      "transfertax": 11.99,
+      "buygas": "216881",
+      "sellgas": "124066"
+    }
+  },
+  "pair": "0xf376928a4Db21eac751b48B5d2067cab7Db19CE0"
+},
+{
+  "_id": {
+    "$oid": "681f880b3719b7c766bd5ce8"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Wrapped Ether",
+      "symbol": "WETH",
+      "address": "0x4200000000000000000000000000000000000006"
+    },
+    "simulationresult": {
+      "buytax": 11.715287565217713,
+      "selltax": 11.980225265421481,
+      "transfertax": 0,
+      "buygas": "111813",
+      "sellgas": "124456"
+    }
+  },
+  "pair": "0xf4bd743253f03c7aAa711366FA767bfd324CF4b2"
+},
+{
+  "_id": {
+    "$oid": "681f898a3719b7c766bd5cea"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "E280",
+      "symbol": "E280",
+      "address": "0x058E7b30200d001130232e8fBfDF900590E0bAA9"
+    },
+    "simulationresult": {
+      "buytax": 4.000000000000006,
+      "selltax": 3.8242114174542206,
+      "transfertax": 3.99,
+      "buygas": "158551",
+      "sellgas": "108154"
+    }
+  },
+  "pair": "0x2E7b933F56b5ccEa9f7FfFf745E7c83661659A7E"
+},
+{
+  "_id": {
+    "$oid": "681f898b3719b7c766bd5cec"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Smoke Ring",
+      "symbol": "SMOKE",
+      "address": "0x1A7472e440069550d703eeeBdbd82f67a3B008c0"
+    },
+    "simulationresult": {
+      "buytax": 14.560003839967738,
+      "selltax": 14.560001965223185,
+      "transfertax": 11,
+      "buygas": "236252",
+      "sellgas": "119150"
+    }
+  },
+  "pair": "0xe0843B8fB940C74beC0de0f480A1b595E6EA5Dab"
+},
+{
+  "_id": {
+    "$oid": "681f898b3719b7c766bd5cee"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Wrapped Ether",
+      "symbol": "WETH",
+      "address": "0x4200000000000000000000000000000000000006"
+    },
+    "simulationresult": {
+      "buytax": 10.503762732863715,
+      "selltax": 10.912176428127813,
+      "transfertax": 0,
+      "buygas": "113773",
+      "sellgas": "132762"
+    }
+  },
+  "pair": "0x98E4003b32E7B325a4214386765A803E3a71fD93"
+},
+{
+  "_id": {
+    "$oid": "681f8bc03719b7c766bd5cf0"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Tribbles",
+      "symbol": "TRBL",
+      "address": "0x0e6a63258E6Dda02c57e18D3d6534969D4172936"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0x4d8741F21a81e184FcA4A22599A84938B711Cd2c"
+},
+{
+  "_id": {
+    "$oid": "681f8bc13719b7c766bd5cf2"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Base God",
+      "symbol": "TYBG",
+      "address": "0x0d97F261b1e88845184f678e2d1e7a98D9FD38dE"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0x539250Ee1517bC54a868D11fC834A98b65aAc785"
+},
+{
+  "_id": {
+    "$oid": "681f8bc13719b7c766bd5cf4"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Wrapped Ether",
+      "symbol": "WETH",
+      "address": "0x4200000000000000000000000000000000000006"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0xF65BB528cED09008603509c3fDa43e1cCfdDF935"
+},
+{
+  "_id": {
+    "$oid": "681f9c83fe2a5143b05d2caf"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Crash",
+      "symbol": "Crash",
+      "address": "0x4DD9077269Dd08899f2A9E73507125962b5BC87f"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0xCd7D206b61452A43E728E7bB2965aC2cbfaFE074"
+},
+{
+  "_id": {
+    "$oid": "681f9c83fe2a5143b05d2cb1"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Mister Miggles",
+      "symbol": "MIGGLES",
+      "address": "0xB1a03EdA10342529bBF8EB700a06C60441fEf25d"
+    },
+    "simulationresult": {
+      "buytax": -12920183631.97928,
+      "selltax": 2.0000000000000004,
+      "transfertax": 0,
+      "buygas": "503179",
+      "sellgas": "146895"
+    }
+  },
+  "pair": "0x006bF5D0b6228F80F6Fd8561979503a21838A124"
+},
+{
+  "_id": {
+    "$oid": "681f9ed1d4c6a91fa5fb95ec"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Brett",
+      "symbol": "BRETT",
+      "address": "0x532f27101965dd16442E59d40670FaF5eBB142E4"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0x404E927b203375779a6aBD52A2049cE0ADf6609B"
+},
+{
+  "_id": {
+    "$oid": "681f9ed2d4c6a91fa5fb95ee"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Uranus",
+      "symbol": "URANUS",
+      "address": "0x5C4348E963369e124cB8E9b1a619F2f6f1717b58"
+    },
+    "simulationresult": {
+      "buytax": 11.999999664968081,
+      "selltax": 11.95927002783563,
+      "transfertax": 11.99,
+      "buygas": "228839",
+      "sellgas": "132108"
+    }
+  },
+  "pair": "0xF3C0B1a3931f05E3356B940c872725c6265d41C7"
+},
+{
+  "_id": {
+    "$oid": "681f9ed2d4c6a91fa5fb95f0"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Mister Miggles",
+      "symbol": "MIGGLES",
+      "address": "0xB1a03EdA10342529bBF8EB700a06C60441fEf25d"
+    },
+    "simulationresult": {
+      "buytax": 11.046937331580935,
+      "selltax": 11.97956174036566,
+      "transfertax": 0,
+      "buygas": "161743",
+      "sellgas": "131709"
+    }
+  },
+  "pair": "0xDE1B91378308B24e23a631E07a10A249B98DcEBf"
+},
+{
+  "_id": {
+    "$oid": "681fa1451bdc88399ca21cc5"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Basenji",
+      "symbol": "BENJI",
+      "address": "0xBC45647eA894030a4E9801Ec03479739FA2485F0"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0x16905890A1D02b6F824387419319Bf4188B961b0"
+},
+{
+  "_id": {
+    "$oid": "681fa1461bdc88399ca21cc7"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Wrapped Ether",
+      "symbol": "WETH",
+      "address": "0x4200000000000000000000000000000000000006"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0x68163919a8a996E9fed4466EE98C7Da785d5fE34"
+},
+{
+  "_id": {
+    "$oid": "681fa1d51bdc88399ca21cc9"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "KAITO",
+      "symbol": "KAITO",
+      "address": "0x98d0baa52b2D063E780DE12F615f963Fe8537553"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0x7067431E5Fe41781eb5F4A88f79ffb8923a39cCd"
+},
+{
+  "_id": {
+    "$oid": "681fa2681bdc88399ca21ccb"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Maelstrom",
+      "symbol": "MAEL",
+      "address": "0x646a6C171149E0E72546C60D7AaC4E73f6152b2c"
+    },
+    "simulationresult": {
+      "buytax": 0.9991608421711093,
+      "selltax": 0.9365129049562465,
+      "transfertax": 0.99,
+      "buygas": "171589",
+      "sellgas": "111028"
+    }
+  },
+  "pair": "0x1195854B73e326d2340CbE8Acc77d6cFb3b88B99"
+},
+{
+  "_id": {
+    "$oid": "681fa2691bdc88399ca21ccd"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "higher",
+      "symbol": "HIGHER",
+      "address": "0x0578d8A44db98B23BF096A382e016e29a5Ce0ffe"
+    },
+    "simulationresult": {
+      "buytax": -14982.167930595082,
+      "selltax": 0.9794634535913742,
+      "transfertax": 0,
+      "buygas": "150827",
+      "sellgas": "111728"
+    }
+  },
+  "pair": "0x9ec53218D2Ad60390fDbe82e040c69Ea93802a97"
+},
+{
+  "_id": {
+    "$oid": "681fa26d1bdc88399ca21ccf"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Maelstrom",
+      "symbol": "MAEL",
+      "address": "0x646a6C171149E0E72546C60D7AaC4E73f6152b2c"
+    },
+    "simulationresult": {
+      "buytax": 0.9980171469149198,
+      "selltax": 0.9133449444556664,
+      "transfertax": 0.99,
+      "buygas": "171292",
+      "sellgas": "110887"
+    }
+  },
+  "pair": "0x09fACa19F6Cb8560F7515D4482B8A57409cE23B7"
+},
+{
+  "_id": {
+    "$oid": "681fa69be4ab9431ad05e921"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "USD Coin",
+      "symbol": "USDC",
+      "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0xab067c01C7F5734da168C699Ae9d23a4512c9FdB"
+},
+{
+  "_id": {
+    "$oid": "681fafdfe4ab9431ad05e923"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "blockchain.com",
+      "symbol": "BLOCKCHAIN",
+      "address": "0x633ef80df97045759c4c1fA0C8974F24fEc779F6"
+    },
+    "simulationresult": {
+      "buytax": 0.9999999722950739,
+      "selltax": 0.9534666864769966,
+      "transfertax": 0.99,
+      "buygas": "177062",
+      "sellgas": "111538"
+    }
+  },
+  "pair": "0xC2147585C91853771bbEE290C01FAFA875449D20"
+},
+{
+  "_id": {
+    "$oid": "681fafdfe4ab9431ad05e925"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "XBTC",
+      "symbol": "XBTC",
+      "address": "0xeC08064423a0D146202ce7D0B3e7FE7b9b8081b7"
+    },
+    "simulationresult": {
+      "buytax": 0.9560723514211886,
+      "selltax": 0.9999999594187191,
+      "transfertax": 0,
+      "buygas": "148391",
+      "sellgas": "110808"
+    }
+  },
+  "pair": "0xE45435872B2EdF4C9679aC07fc0b1BF122a98f2A"
+},
+{
+  "_id": {
+    "$oid": "681fafe0e4ab9431ad05e927"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "BitcoinBR",
+      "symbol": "BTCBR",
+      "address": "0xcE604FAB21E856a72a585976c51884f921f20352"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0xF48fe708EEdbC2df84BAf52B484b950851560CE0"
+},
+{
+  "_id": {
+    "$oid": "6820748660587c1249196233"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Virtual Protocol",
+      "symbol": "VIRTUAL",
+      "address": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b"
+    },
+    "simulationresult": {
+      "buytax": 0.9999999980205704,
+      "selltax": 0.9999999999999999,
+      "transfertax": 0,
+      "buygas": "156709",
+      "sellgas": "109690"
+    }
+  },
+  "pair": "0xFa65a76655F3C0641B79e89dE3f51459c3727823"
+},
+{
+  "_id": {
+    "$oid": "682081f573319bff34789690"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Wrapped Ether",
+      "symbol": "WETH",
+      "address": "0x4200000000000000000000000000000000000006"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0x3520Cdbe82bcBC7d5AeE095C84217A11cf53BF5a"
+},
+{
+  "_id": {
+    "$oid": "68208e04aec1f9112d0db805"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "All Your Base",
+      "symbol": "AYB",
+      "address": "0x7ED613AB8b2b4c6A781DDC97eA98a666c6437511"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0x942c42B6BF065B5dc4d970E6b6A9A8Ef8921EE2D"
+},
+{
+  "_id": {
+    "$oid": "68208e04aec1f9112d0db807"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Wrapped Ether",
+      "symbol": "WETH",
+      "address": "0x4200000000000000000000000000000000000006"
+    },
+    "simulationresult": {
+      "buytax": 3.000002516026791,
+      "selltax": 0,
+      "transfertax": 0,
+      "buygas": "141517",
+      "sellgas": "104643"
+    }
+  },
+  "pair": "0x7cb15019aDFbce42BffBa0958E9901d0CEF5Ef69"
+},
+{
+  "_id": {
+    "$oid": "68208f94aec1f9112d0db809"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Akashalife",
+      "symbol": "AK1111",
+      "address": "0x54b659832f59c24ceC0E4A2Cd193377F1BCEfc3c"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0x83FBE375B378573d5d99d7FAf0b80b972348bfd3"
+},
+{
+  "_id": {
+    "$oid": "68208f95aec1f9112d0db80b"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "USD Coin",
+      "symbol": "USDC",
+      "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0x7F85E0C38Ba63F7236117472Fa71faf655769C8A"
+},
+{
+  "_id": {
+    "$oid": "68208f95aec1f9112d0db80d"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Wrapped Ether",
+      "symbol": "WETH",
+      "address": "0x4200000000000000000000000000000000000006"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0xE5CA910f564E7A3EE1ca7a4D9E0D83e0e5dBDD02"
+},
+{
+  "_id": {
+    "$oid": "68221aeaa0069c3f2184b7e4"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Virtual Protocol",
+      "symbol": "VIRTUAL",
+      "address": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b"
+    },
+    "simulationresult": {
+      "buytax": 0.999999995958023,
+      "selltax": 1.0000000000000056,
+      "transfertax": 0,
+      "buygas": "156709",
+      "sellgas": "109690"
+    }
+  },
+  "pair": "0xA1ddDB82501E8fe2d92Ad0E8Ba331313f501de72"
+},
+{
+  "_id": {
+    "$oid": "68221d28e4b6941629f4c5e3"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "",
+      "symbol": "",
+      "address": "0x99298C6bE0e8ec9E56B7A2bE5850aBE1Fc109D94"
+    },
+    "simulationresult": {
+      "buytax": 1,
+      "selltax": 1,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0xd2732189bCDcF500c392e21F916166F06D502D53"
+},
+{
+  "_id": {
+    "$oid": "68221eddbfe8bd445cafefb3"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Stonks Base ",
+      "symbol": "Stonks ",
+      "address": "0x70C620E55Fb2333078Cc34B711EEB58a99617b6d"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0xED138b7017C438b1849c621ab743B99D1eD6FDf4"
+},
+{
+  "_id": {
+    "$oid": "68221fc1bfe8bd445cafefb5"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Dai Stablecoin",
+      "symbol": "DAI",
+      "address": "0x50c5725949A6F0c72E6C4a641F24049A917DB0Cb"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0x8b7CC11FF640a494e5A31A82415BB0d831E62363"
+},
+{
+  "_id": {
+    "$oid": "68221fc3bfe8bd445cafefb7"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Wrapped Ether",
+      "symbol": "WETH",
+      "address": "0x4200000000000000000000000000000000000006"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0x0FeB1490f80B6978002c3E501753562f2F2853B2"
+},
+{
+  "_id": {
+    "$oid": "68222016bfe8bd445cafefb9"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "DeFi-IRA",
+      "symbol": "IRA",
+      "address": "0x029C58A909fBe3d4BE85a24f414DDa923A3Fde0F"
+    },
+    "simulationresult": {
+      "buytax": 3.9999999999999933,
+      "selltax": 3.9950329214273785,
+      "transfertax": 3.99,
+      "buygas": "671264",
+      "sellgas": "690699"
+    }
+  },
+  "pair": "0x25a4967d03F92Abb4d631f221Cb3f300aF0f682B"
+},
+{
+  "_id": {
+    "$oid": "68222017bfe8bd445cafefbb"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Virtual Protocol",
+      "symbol": "VIRTUAL",
+      "address": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b"
+    },
+    "simulationresult": {
+      "buytax": 3.999999028192996,
+      "selltax": 3.999999999999995,
+      "transfertax": 0,
+      "buygas": "815761",
+      "sellgas": "435350"
+    }
+  },
+  "pair": "0x6e118F47aF3DF3fa0236DF907dE0638129056038"
+},
+{
+  "_id": {
+    "$oid": "682220b8bfe8bd445cafefbd"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Wrapped Ether",
+      "symbol": "WETH",
+      "address": "0x4200000000000000000000000000000000000006"
+    },
+    "simulationresult": {
+      "buytax": 99.6580543951395,
+      "selltax": 0,
+      "transfertax": 0,
+      "buygas": "254049",
+      "sellgas": "110685"
+    }
+  },
+  "pair": "0xB5cEeDc663a52cD49BF4b5Ec27266D87cc182eF9"
+},
+{
+  "_id": {
+    "$oid": "682222ce9f6b609ad4df0ce5"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Wrapped Ether",
+      "symbol": "WETH",
+      "address": "0x4200000000000000000000000000000000000006"
+    },
+    "simulationresult": {
+      "buytax": 2.0000372927206045,
+      "selltax": 2.0000000000000067,
+      "transfertax": 0,
+      "buygas": "153390",
+      "sellgas": "209395"
+    }
+  },
+  "pair": "0x85084ad2C2Ff9fed0CE51B27EAe79A70C1A371CB"
+},
+{
+  "_id": {
+    "$oid": "6822248b9f6b609ad4df0ce7"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "BABY DEGEN",
+      "symbol": "BABYDEGEN",
+      "address": "0x08bEa95Ec37829CBBdA9B556F340464d38546160"
+    },
+    "simulationresult": {
+      "buytax": 4.9999999999999964,
+      "selltax": 5.1844191430033355,
+      "transfertax": 0,
+      "buygas": "685905",
+      "sellgas": "613167"
+    }
+  },
+  "pair": "0xe38d184e6C3d8B7b4AA21de866a4adE8De490FF3"
+},
+{
+  "_id": {
+    "$oid": "6822248c9f6b609ad4df0ce9"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Degen",
+      "symbol": "DEGEN",
+      "address": "0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed"
+    },
+    "simulationresult": {
+      "buytax": -49366005.97482666,
+      "selltax": 4.999999999999995,
+      "transfertax": 0,
+      "buygas": "698975",
+      "sellgas": "472108"
+    }
+  },
+  "pair": "0xd457793A12dEEC4c90F2Fb2Fc3296E760f313261"
+},
+{
+  "_id": {
+    "$oid": "682391ea2ec276fa8a0715e9"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Wrapped Ether",
+      "symbol": "WETH",
+      "address": "0x4200000000000000000000000000000000000006"
+    },
+    "simulationresult": {
+      "buytax": 3.9999999828594297,
+      "selltax": 0,
+      "transfertax": 0,
+      "buygas": "141904",
+      "sellgas": "105812"
+    }
+  },
+  "pair": "0xC2B4092e4Ee1c89975eb35AD799dD1069B5753B5"
+},
+{
+  "_id": {
+    "$oid": "6823a411e6168cb606e14197"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "The DUB Token",
+      "symbol": "DUB",
+      "address": "0x30457a1ab7cd796d6E55E4e5BA12e09f2283e856"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0x55371291c0477f18FBbBB0D4D45E4092b7bbbC57"
+},
+{
+  "_id": {
+    "$oid": "6823a412e6168cb606e14199"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "AEROBUD",
+      "symbol": "AEROBUD",
+      "address": "0xFad8CB754230dbFd249Db0E8ECCb5142DD675a0d"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0xcb74aA485466adCb195F2C70b7Da19d543F1019B"
+},
+{
+  "_id": {
+    "$oid": "682631a8d5041f1cd616ec27"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "TOTEST",
+      "symbol": "TOTEST",
+      "address": "TOTEST"
+    },
+    "simulationresult": {
+      "buytax": 0,
+      "selltax": 100,
+      "transfertax": 0,
+      "buygas": "0",
+      "sellgas": "0"
+    }
+  },
+  "pair": "0x84caEDf89b3efA46cb4fEf39B010B40E32886202"
+},
+{
+  "_id": {
+    "$oid": "682784b23d98c73a561cb7c9"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Maelstrom",
+      "symbol": "MAEL",
+      "address": "0x646a6C171149E0E72546C60D7AaC4E73f6152b2c"
+    },
+    "simulationresult": {
+      "buytax": 0.9999999700807816,
+      "selltax": 0.998113024212121,
+      "transfertax": 0.99,
+      "buygas": "170851",
+      "sellgas": "113216"
+    }
+  },
+  "pair": "0xcff7d77F0Ab862145D1C4aaf6a6B0E55f9B7766B"
+},
+{
+  "_id": {
+    "$oid": "682784b33d98c73a561cb7cb"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "Andy",
+      "symbol": "ANDY",
+      "address": "0x18A8BD1fe17A1BB9FFB39eCD83E9489cfD17a022"
+    },
+    "simulationresult": {
+      "buytax": -15792.718155280372,
+      "selltax": 0.9791670238861849,
+      "transfertax": 0,
+      "buygas": "170873",
+      "sellgas": "119880"
+    }
+  },
+  "pair": "0x58b4a02d7E9A4aB084c48368796eA2EE09a3424d"
+},
+{
+  "_id": {
+    "$oid": "682891b763257eea30e27402"
+  },
+  "honeypotresponse": {
+    "token": {
+      "name": "whim.bet by Virtuals",
+      "symbol": "WHIM",
+      "address": "0x39a1CCE09D7354Ac2DB86c6b02924360a10E4793"
+    },
+    "simulationresult": {
+      "buytax": 0.9999999999999911,
+      "selltax": 0.9999988235763548,
+      "transfertax": 0,
+      "buygas": "169331",
+      "sellgas": "108562"
+    }
+  },
+  "pair": "0xd2DAdbF085BE206b9B5579Fe545BAE174b6b587B"
+}]

@@ -1,0 +1,32 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "From \"Into the Dark Forest: Engineering working Arbitrage from DeFi Data (and Why We Should Still Tread Carefully)\" article.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kylerepo/dark-forest-arbitrage.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/kylerepo/dark-forest-arbitrage/issues"
+  },
+  "homepage": "https://github.com/kylerepo/dark-forest-arbitrage#readme",
+  "dependencies": {
+    "@bgd-labs/aave-address-book": "^4.27.0",
+    "axios": "^1.11.0",
+    "dotenv": "^17.2.1",
+    "ethers": "^6.15.0",
+    "optimization-js": "^1.5.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^4.0.0",
+    "hardhat": "^3.0.0"
+  }
+}

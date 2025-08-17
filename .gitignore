@@ -19,9 +19,15 @@
 *.out
 
 # Dependency directories (remove the comment below to include it)
-# vendor/
+vendor/
+
+# Node.js
+node_modules/
 
 # Go workspace file
 go.work
+
+# Environment variables
+.env
 
 # End of https://www.toptal.com/developers/gitignore/api/go

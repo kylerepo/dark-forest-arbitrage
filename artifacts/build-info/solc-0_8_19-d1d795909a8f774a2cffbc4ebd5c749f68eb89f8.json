@@ -1,0 +1,35 @@
+{
+  "_format": "hh3-sol-build-info-1",
+  "id": "solc-0_8_19-d1d795909a8f774a2cffbc4ebd5c749f68eb89f8",
+  "solcVersion": "0.8.19",
+  "solcLongVersion": "0.8.19+commit.7dd6d404",
+  "userSourceNameMap": {
+    "contracts/AaveV3Flashloan.sol": "project/contracts/AaveV3Flashloan.sol"
+  },
+  "input": {
+    "language": "Solidity",
+    "settings": {
+      "evmVersion": "paris",
+      "outputSelection": {
+        "*": {
+          "": [
+            "ast"
+          ],
+          "*": [
+            "abi",
+            "evm.bytecode",
+            "evm.deployedBytecode",
+            "evm.methodIdentifiers",
+            "metadata"
+          ]
+        }
+      },
+      "remappings": []
+    },
+    "sources": {
+      "project/contracts/AaveV3Flashloan.sol": {
+        "content": "// SPDX-License-Identifier: MIT\npragma solidity ^0.8.19;\n\ninterface IPool {\n    function flashLoanSimple(\n        address receiverAddress,\n        address asset,\n        uint256 amount,\n        bytes calldata params,\n        uint16 referralCode\n    ) external;\n}\n\ninterface IFlashLoanSimpleReceiver {\n    function executeOperation(\n        address asset,\n        uint256 amount,\n        uint256 premium,\n        address initiator,\n        bytes calldata params\n    ) external returns (bool);\n}\n\ninterface IUniswapV2Router {\n    function swapExactTokensForTokens(\n        uint amountIn,\n        uint amountOutMin,\n        address[] calldata path,\n        address to,\n        uint deadline\n    ) external returns (uint[] memory amounts);\n}\n\ninterface IERC20 {\n    function approve(address spender, uint value) external returns (bool);\n    function transferFrom(address from, address to, uint value) external returns (bool);\n    function transfer(address to, uint value) external returns (bool);\n    function balanceOf(address account) external view returns (uint);\n}\n\ncontract AaveV3Flashloan is IFlashLoanSimpleReceiver {\n    address public owner;\n    IPool public immutable POOL;\n\n    modifier onlyOwner() {\n        require(msg.sender == owner, \"Not owner\");\n        _;\n    }\n\n    constructor(address poolAddress) {\n        owner = msg.sender;\n        POOL = IPool(poolAddress);\n    }\n\n    struct SwapStep {\n        address router;\n        address[] path;\n        uint minOut;\n    }\n\n    function startArbitrage(\n        address token,\n        uint256 amount,\n        SwapStep[] calldata steps,\n        uint256 minFinalOut\n    ) external onlyOwner {\n        bytes memory params = abi.encode(steps, minFinalOut);\n        POOL.flashLoanSimple(address(this), token, amount, params, 0);\n    }\n\n    function executeOperation(\n        address asset,\n        uint256 amount,\n        uint256 premium,\n        address initiator,\n        bytes calldata params\n    ) external override returns (bool) {\n        require(msg.sender == address(POOL), \"Untrusted lender\");\n        require(initiator == owner, \"Unauthorized initiator\");\n\n        (SwapStep[] memory steps, uint256 minFinalOut) = abi.decode(params, (SwapStep[], uint256));\n\n        // Execute the arbitrage\n        address currentToken = asset;\n        uint currentAmount = amount;\n\n        for (uint i = 0; i < steps.length; i++) {\n            SwapStep memory step = steps[i];\n            require(step.path[0] == currentToken, \"Path mismatch\");\n\n            address outputToken = step.path[step.path.length - 1];\n\n            // Save balance before swap\n            uint balanceBefore = IERC20(outputToken).balanceOf(address(this));\n\n            // Safe approve\n            require(IERC20(currentToken).approve(step.router, 0), \"Reset approve failed\");\n            require(IERC20(currentToken).approve(step.router, currentAmount), \"Approve failed\");\n\n            IUniswapV2Router(step.router).swapExactTokensForTokens(\n                currentAmount,\n                step.minOut,\n                step.path,\n                address(this),\n                block.timestamp\n            );\n\n            uint balanceAfter = IERC20(outputToken).balanceOf(address(this));\n            uint received = balanceAfter - balanceBefore;\n\n            require(received >= step.minOut, \"Slippage too high\");\n\n            currentToken = outputToken;\n            currentAmount = received;\n        }\n\n        require(currentAmount >= amount + premium, \"Insufficient profit\");\n        require(currentAmount >= minFinalOut, \"Final output too low\");\n\n        // Repay the loan by approving the Pool to pull the funds\n        require(IERC20(asset).approve(address(POOL), amount + premium), \"Approval failed\");\n        \n        // Transfer profits to owner\n        uint profit = IERC20(asset).balanceOf(address(this)) - (amount + premium);\n        if (profit > 0) {\n            require(IERC20(asset).transfer(owner, profit), \"Profit transfer failed\");\n        }\n\n        return true;\n    }\n\n    function withdrawToken(address token) external onlyOwner {\n        uint bal = IERC20(token).balanceOf(address(this));\n        require(bal > 0, \"No balance\");\n        require(IERC20(token).transfer(owner, bal), \"Transfer failed\");\n    }\n\n    function withdrawETH() external onlyOwner {\n        uint balance = address(this).balance;\n        require(balance > 0, \"No ETH\");\n        (bool success, ) = owner.call{value: balance}(\"\");\n        require(success, \"ETH transfer failed\");\n    }\n\n    receive() external payable {}\n}\n"
+      }
+    }
+  }
+}
